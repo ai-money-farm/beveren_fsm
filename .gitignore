@@ -1,0 +1,9 @@
+node_modules/
+schedule/node_modules/
+schedule/dist/
+*.pyc
+__pycache__/
+.env
+*.egg-info/
+dist/
+build/
